@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.mukashfi_elneil.twa",
+        "sha256_cert_fingerprints": ["AF:A1:E0:69:08:F8:2B:EF:9F:57:9E:7F:8C:9A:0E:7C:C3:7B:9B:5A:2D:09:35:BC:BD:70:FC:2F:0A:AB:0C:81"]
+      }
+    }]
